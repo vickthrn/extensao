@@ -1,34 +1,9 @@
 {
-  "id": "com.stremio.brazuca.addon",
-  "version": "0.1.1",
+  "id": "vickthrn.brazuca.provider",
   "name": "Brazuca Torrents",
-  "description": "Fornece streams de filmes e series dublados de provedores de torrent. Suporta atualmente ApacheTorrent(+), BaixaFilmesTorrentHD(+), EraiRaws(+), HDRTorrent(+), NyaaSi(+), RedeTorrent(+), VacaTorrent(+). (This addon was made based on Torrentio, all credits are to its creator).",
-  "catalogs": [],
-  "resources": [
-    {
-      "name": "stream",
-      "types": [
-        "movie",
-        "series",
-        "anime"
-      ],
-      "idPrefixes": [
-        "tt",
-        "kitsu"
-      ]
-    }
-  ],
-  "types": [
-    "movie",
-    "series",
-    "anime",
-    "other"
-  ],
-  "background": "https://i.imgur.com/QnbEGow.png",
-  "logo": "https://i.imgur.com/KVpfrAk.png",
-  "behaviorHints": {
-    "configurable": true,
-    "configurationRequired": false,
-    "p2p": true
-  }
+  "version": "0.1.1",
+  "description": "Provedor de torrents dublados",
+  "manifestUrl": "https://raw.githubusercontent.com/vickthrn/extensao/refs/heads/main/manifest.json",
+  "type": "provider",
+  "pluginUrl": "https://raw.githubusercontent.com/vickthrn/extensao/refs/heads/main/manifest.json"
 }
